@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -7,9 +6,8 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #2f3031, #764ba2);
+    background: linear-gradient(135deg, #b1b9da, #7a6c88);
     min-height: 100vh;
-
     display: flex;
     justify-content: center;
     align-items: center;

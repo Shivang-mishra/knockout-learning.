@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+     <script src="./knockout-3.5.3.js"></script>
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-container" >
+       <div class="card" data-bind="visible: !islogedIn()">
+        <h1>welcome back!</h1>
+        <p>Please enter your credentials to log in.</p>
+        <form data-bind="submit: login">
+            <h2>Login</h2>
+            <div class="form-group">
+                <label for="username">Username:</label>
+                <input type="text" id="username" placeholder="Enter your username" data-bind="value: username" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="password" id="password" placeholder="Enter your password" data-bind="value: password" required>
+            </div>
+            <p class="error" data-bind="visible: errorMessage, text: errorMessage"></p>
+            <button type="submit">Login</button>
+        </form>
+       
+    </div>
+
+    <div class="dashboard" data-bind="visible: islogedIn">
+        <h1>Dashboard</h1>
+        <h2>Hello, <span data-bind="text: loggedInUser"></span>!</h2>
+        <p>Welcome to your dashboard!</p>
+       <button class="logout-btn" data-bind="click: logout">Logout</button>
+    </div>
+    </div>
+    <script src="script4.js"></script>
+</body>
+</html>
